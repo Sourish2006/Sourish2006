@@ -53,10 +53,6 @@
 
 <div align="center">
 
-### 📊 GitHub Activity
-
-![Sourish's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sourish2006&show_icons=true&theme=tokyonight&hide_border=true)
-
 📫 **Reach out anytime:** [girisourish415@gmail.com](mailto:girisourish415@gmail.com) • [LinkedIn Profile](https://www.linkedin.com/in/sourish-giri-804a23343)
 
 </div>
